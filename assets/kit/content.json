@@ -1,0 +1,33 @@
+{
+  "words": {
+    "first": "Introducing",
+    "name": "tallyra",
+    "a": "Expense claims",
+    "b": "that finally",
+    "c": "add",
+    "d": "up.",
+    "input": "Ask it.",
+    "result": "See it.",
+    "choice": "Settle it.",
+    "artefact": "File it.",
+    "line": "Ask it, then file it."
+  },
+  "font": "Plus Jakarta Sans Variable",
+  "signs": ["0", "1", "%", "+", "=", "€", "$", "#"],
+  "key": 0,
+  "colours": {
+    "accent": "#2f7bff",
+    "sweep": ["#ff8a5c", "#ffc24d"],
+    "seats": [0.045, 0.10, 0.22],
+    "white": ["#fafbfd", "#eef3fb", "#fdf1e4", "#e2ebf8"],
+    "input": ["#ffe3b0", "#ffc98a", "#fff4d6", "#f8dcc4"],
+    "result": ["#0b1220", "#1b3f86", "#2a6f9e", "#070b14"],
+    "choice": ["#cfeee4", "#a3dccb", "#f3f6e4", "#84c9b6"],
+    "dots": {
+      "white": { "calm": "#8fa3c4", "hot": "#2f7bff", "full": "#fafbfd" },
+      "input": { "calm": "#e8b678", "hot": "#ffffff", "rim": "#2f7bff", "full": "#0b1220" },
+      "choice": { "calm": "#7fc4b0", "hot": "#ffffff", "rim": "#2f7bff", "full": "#6ea6ff" }
+    },
+    "inks": { "input": [0.05, 0.02, 0.006], "result": [0.95, 0.98, 1], "choice": [0.006, 0.035, 0.028] }
+  }
+}
